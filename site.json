@@ -1,7 +1,10 @@
 {
-  "developerName": "BISWASH NEUPANE",
-  "email": "nbiswash77@gmail.com",
-  "apps": [
-    { "name": "Color Sort Mania", "playUrl": "" }
-  ]
+"developerName": "BISWASH NEUPANE",
+"email": "nbiswash77@gmail.com",
+"apps": [
+{
+"name": "Color Sort Mania",
+"downloadUrl": "ColorSortMania.apk"
+}
+]
 }
