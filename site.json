@@ -1,10 +1,10 @@
 {
-"developerName": "BISWASH NEUPANE",
-"email": "nbiswash77@gmail.com",
-"apps": [
-{
-"name": "Color Sort Mania",
-"downloadUrl": "ColorSortMania.apk"
-}
-]
+  "developerName": "BISWASH NEUPANE",
+  "email": "nbiswash77@gmail.com",
+  "apps": [
+    {
+      "name": "Color Sort Mania",
+      "playUrl": "https://github.com/biswash122/Biswashgame.github.io/raw/refs/heads/main/Apprelese.apk"
+    }
+  ]
 }
